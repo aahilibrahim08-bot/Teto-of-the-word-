@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Teto Daily</title>
+    <style>
+        body, html { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; display: flex; flex-direction: column; justify-content: center; align-items: center; overflow: hidden; font-family: monospace; }
+        #loader { color: #ff007f; font-size: 16px; font-weight: bold; text-align: center; }
+        video { width: 100%; height: 100%; object-fit: cover; display: none; background: black; }
+    </style>
+</head>
+<body>
+    <div id="loader">Checking for new Teto words...</div>
+    <video id="tetoPlayer" playsinline autoplay></video>
+    <script src="app.js"></script>
+</body>
+</html>
